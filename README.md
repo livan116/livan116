@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I'm currently learning Full stack development<br>🔭 I'm currently working on freelance projects.<br>👯 I'm looking to collaborate to open-source projects.<br>📫 How to reach me livankumar112@gmail.com
+🌱 Full stack development<br>🔭 I'm currently working on freelance projects.<br>👯 I'm looking to collaborate to open-source projects.<br>📫 How to reach me livankumar112@gmail.com
 
 
 ## 🌐 Socials:
