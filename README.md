@@ -1,8 +1,8 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Livan%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58" width="100%" alt="Livan Kumar, Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=200&section=header&text=Livan%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58" width="100%" alt="Livan Kumar, Full Stack Developer" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+full+stack+web+apps;Java+%7C+Python+%7C+JavaScript;Open+to+open-source+collaboration" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Building+full+stack+web+apps;Java+%7C+Python+%7C+JavaScript;Open+to+open-source+collaboration" alt="Typing introduction" />
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/livan-kumar-854758207)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/livan_kumar121)
@@ -10,54 +10,58 @@
  
 </div>
  
-## 💫 About Me
+## About
  
-```java
-public class LivanKumar {
-    String role          = "Full Stack Developer";
-    String currentlyOn   = "Freelance projects";
-    String lookingFor    = "Open-source collaborations";
-    String reachMeAt     = "livankumar112@gmail.com";
-}
-```
+I’m a full stack developer currently working on freelance projects, and I’m looking to collaborate on open-source work. I build with **React** on the front end and **Node.js, Express and MongoDB** on the back end.
  
-## 💻 Tech Stack
+| Focus | Details |
+| :--- | :--- |
+| **Role** | Full Stack Developer |
+| **Currently** | Freelance projects |
+| **Open to** | Open-source collaboration |
+| **Contact** | [livankumar112@gmail.com](mailto:livankumar112@gmail.com) |
+ 
+## Tech Stack
  
 <div align="center">
- 
-**Languages**
- 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Java, Python, JavaScript, HTML5, CSS3" />
- 
-**Frontend**
- 
-<img src="https://skillicons.dev/icons?i=react,tailwind" alt="React, Tailwind CSS" />
- 
-**Backend & Database**
- 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB" />
- 
-**Deployment**
- 
-<img src="https://skillicons.dev/icons?i=vercel" height="48" alt="Vercel" />
-<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="48" alt="Render" />
- 
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=java,python,js,html,css" height="44" alt="Java, Python, JavaScript, HTML5, CSS3" /></td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,tailwind" height="44" alt="React, Tailwind CSS" /></td>
+</tr>
+<tr>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express" height="44" alt="Node.js, Express" /></td>
+</tr>
+<tr>
+<td><b>Database</b></td>
+<td><img src="https://skillicons.dev/icons?i=mongodb" height="44" alt="MongoDB" /></td>
+</tr>
+<tr>
+<td><b>Deployment</b></td>
+<td><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Vercel" /> <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="44" alt="Render" /></td>
+</tr>
+</table>
 </div>
  
-## 📊 GitHub Stats
+## GitHub Activity
  
 <div align="center">
  
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=livan116&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=livan116&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=livan116&theme=github_dark&hide_border=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=livan116&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
  
-<img src="https://streak-stats.demolab.com/?user=livan116&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=livan116&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
  
 <br/>
  
-<img src="https://komarev.com/ghpvc/?username=livan116&color=2c5364&style=flat-square&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=livan116&color=1E3A8A&style=flat-square&label=Profile+views" alt="Profile views" />
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E3A8A&height=100&section=footer" width="100%" alt="" />
  
 </div>
  
