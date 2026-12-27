@@ -1,24 +1,63 @@
-# 💫 About Me:
-🌱 Full stack development<br>🔭 I'm currently working on freelance projects.<br>👯 I'm looking to collaborate to open-source projects.<br>📫 How to reach me livankumar112@gmail.com
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/livan-kumar-854758207) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/livan_kumar121) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=livan116&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=livan116&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=livan116&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=livan116&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=livan116&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=livan116&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Livan%20Kumar&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58" width="100%" alt="Livan Kumar, Full Stack Developer" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+full+stack+web+apps;Java+%7C+Python+%7C+JavaScript;Open+to+open-source+collaboration" alt="Typing introduction" />
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/livan-kumar-854758207)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/livan_kumar121)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:livankumar112@gmail.com)
+ 
+</div>
+ 
+## 💫 About Me
+ 
+```java
+public class LivanKumar {
+    String role          = "Full Stack Developer";
+    String currentlyOn   = "Freelance projects";
+    String lookingFor    = "Open-source collaborations";
+    String reachMeAt     = "livankumar112@gmail.com";
+}
+```
+ 
+## 💻 Tech Stack
+ 
+<div align="center">
+ 
+**Languages**
+ 
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css" alt="Java, Python, JavaScript, HTML5, CSS3" />
+ 
+**Frontend**
+ 
+<img src="https://skillicons.dev/icons?i=react,tailwind" alt="React, Tailwind CSS" />
+ 
+**Backend & Database**
+ 
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Node.js, Express, MongoDB" />
+ 
+**Deployment**
+ 
+<img src="https://skillicons.dev/icons?i=vercel" height="48" alt="Vercel" />
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" height="48" alt="Render" />
+ 
+</div>
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=livan116&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=livan116&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+ 
+<img src="https://streak-stats.demolab.com/?user=livan116&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+ 
+<br/>
+ 
+<img src="https://komarev.com/ghpvc/?username=livan116&color=2c5364&style=flat-square&label=Profile+views" alt="Profile views" />
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" alt="" />
+ 
+</div>
+ 
